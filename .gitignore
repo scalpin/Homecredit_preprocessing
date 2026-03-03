@@ -1,0 +1,79 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.condarc
+
+# packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# tests / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# logs
+*.log
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Data / artifacts (важно)
+# =========================
+# raw datasets (обычно не коммитят)
+data/raw/
+data/processed/
+
+# exports / reports / results
+reports/
+output/
+outputs/
+artifacts/
+models/
+
+# temp
+tmp/
+temp/
+
+# =========================
+# Kaggle credentials (если используешь kaggle api)
+# =========================
+kaggle.json
+.kaggle/
